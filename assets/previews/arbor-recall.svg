@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-labelledby="title desc">
+<title id="title">Arbor Recall illustration</title><desc id="desc">A remembered phrase, melodic shapes, leads back to the original note.</desc>
+<rect width="1200" height="750" fill="#e6e9e1"/>
+<g fill="none" stroke="#c9d1c1" stroke-width="2"><path d="M-110 695C170 512 301 747 539 647S874 507 1310 683"/><path d="M-110 729C194 544 327 775 552 681S883 535 1310 715"/><path d="M-110 763C221 577 351 799 567 715S884 567 1310 747"/></g>
+<g font-family="Geist, system-ui, sans-serif" fill="#22302b">
+<text x="104" y="133" font-size="28" letter-spacing="5">ARBOR / RECALL</text>
+<rect x="104" y="202" width="992" height="109" rx="21" fill="#f6f7f1" stroke="#c4cec0" stroke-width="2"/>
+<circle cx="162" cy="251" r="14" fill="none" stroke="#526956" stroke-width="4"/><path d="m173 262 11 11" fill="none" stroke="#526956" stroke-width="4" stroke-linecap="round"/>
+<text x="214" y="270" font-size="43">melodic shapes</text>
+<path d="M600 332v63m-15-15 15 15 15-15" fill="none" stroke="#526956" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="104" y="421" width="992" height="172" rx="21" fill="#26392f"/>
+<text x="151" y="473" font-size="24" letter-spacing="3" fill="#b9cbbb">BACK TO THE NOTE</text>
+<text x="151" y="536" font-size="39" fill="#f6f7f1">See the words in context.</text>
+<text x="104" y="654" font-size="23" letter-spacing="2">ILLUSTRATED WORKFLOW</text>
+</g></svg>
